@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0-beta.2",
-  "notes": "Első frissítési próba. Javítások és a frissítő ellenőrzése; új funkció nincs.\nFirst update test. Fixes and updater verification; no new features.\n",
-  "pub_date": "2026-12-08T12:04:18.716Z",
+  "version": "0.1.0-beta.3",
+  "notes": "- New installer: open the DMG and drag FocusPet to Applications.\n- The app is now called FocusPet everywhere (Finder, Launchpad, System Settings).\n- Requires an Apple Silicon Mac with macOS 11 or later; older Macs get a clear message.\n- Signed with FocusPet's permanent signing certificate. If you updated from beta.2, grant Accessibility, Automation and Keychain access once more; future updates keep them.\n",
+  "pub_date": "2026-12-08T13:48:18.866Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkVqb3ZhN3VuR2hjbDdWOVRkek80RGpqWnA3eStGME5kcDRyVWN2RW02M2RxOVE2K0I5SHNYcGZnMDBZV0d5SkYyYXBMOWhWRjl6eFN0OTJvTFNSUVNsVmdkODZ5UndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMxNDU4CWZpbGU6Rm9jdXNQZXQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWJldGEuMgp6Y3FLZ2hPaWJEazQ2YTRxMXpBZFlaV2hFbTZaMUY5cWd2dFZONFdTWllGbi82VU1IelFNT0FtcnJFNjd4ZnJreVpsMDY5Qk9EUUV4bitYYmlOTlREdz09Cg==",
-      "url": "https://github.com/JZsolt/focus-pet-releases/releases/download/v0.1.0-beta.2/FocusPet.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkVqb3ZhN3VuR29oUncwMlF2bUhKQ1dPNVFuYXVoTC9kM2dkbDBUQVNKN2x6TCtJOXh6NCs5eXBQMlovTzhhc1hUcHRzVWhaR2NhdkdZL2JjeEdyMnZqcmw4cGIzM1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM3Njk4CWZpbGU6Rm9jdXNQZXQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWJldGEuMwpxd3RlRUtMaDZiQit2M25mTklMS216dXpERFRiTGIzOTg1MmxZMGoyL2tWaEhmb0hJTlFOTldLUXpkTGhtZzh2LzlMTlRCRldja1NZdEdhRFNFVVREdz09Cg==",
+      "url": "https://github.com/JZsolt/focus-pet-releases/releases/download/v0.1.0-beta.3/FocusPet.app.tar.gz"
     }
   }
 }
