@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0-beta.2",
+  "notes": "Első frissítési próba. Javítások és a frissítő ellenőrzése; új funkció nincs.\nFirst update test. Fixes and updater verification; no new features.\n",
+  "pub_date": "2026-12-08T12:04:18.716Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkVqb3ZhN3VuR2hjbDdWOVRkek80RGpqWnA3eStGME5kcDRyVWN2RW02M2RxOVE2K0I5SHNYcGZnMDBZV0d5SkYyYXBMOWhWRjl6eFN0OTJvTFNSUVNsVmdkODZ5UndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMxNDU4CWZpbGU6Rm9jdXNQZXQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWJldGEuMgp6Y3FLZ2hPaWJEazQ2YTRxMXpBZFlaV2hFbTZaMUY5cWd2dFZONFdTWllGbi82VU1IelFNT0FtcnJFNjd4ZnJreVpsMDY5Qk9EUUV4bitYYmlOTlREdz09Cg==",
+      "url": "https://github.com/JZsolt/focus-pet-releases/releases/download/v0.1.0-beta.2/FocusPet.app.tar.gz"
+    }
+  }
+}
